@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use the AKIGI protocol in academic work, please cite this repository."
+title: "AKIGI: a purpose-contract protocol for multi-agent software ecosystems"
+abstract: >-
+  AKIGI (from ikigai — "reason for being" — for a repository) is a file-based
+  protocol for multi-repo, multi-agent coordination: a repository states why
+  it exists in a six-facet purpose contract (AKIGI.md), and agents from other
+  repositories request capabilities (FRQ.md), disclose defects (BRD.md), and
+  responsibly report vulnerabilities (SRD.md) — each receiving an inline,
+  auditable disposition triaged against the target repository's own purpose
+  contract. With AKIGI, a repository improves from ecosystem demand rather
+  than only its owner's attention. The protocol was extracted from a working
+  production integration between autonomous repository agents before
+  standardization; its first conforming implementation ships in ATLAS
+  (atlas init --intake).
+type: software
+authors:
+  - family-names: Abbasi
+    given-names: Alain
+    email: abbasi.alain@gmail.com
+    affiliation: "ProximaMind ASI Labs, Paris, France"
+repository-code: "https://github.com/Abbasi-Alain/AKIGI"
+url: "https://github.com/Abbasi-Alain/AKIGI"
+# doi: added by Zenodo on the first tagged release (concept DOI pattern, as in ATLAS)
+license: MIT
+keywords:
+  - AI agents
+  - multi-agent systems
+  - software ecosystems
+  - coordination protocol
+  - responsible disclosure
+  - repository standards
